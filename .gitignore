@@ -1,0 +1,9 @@
+node_modules
+.nuxt
+.vscode
+.output
+
+# Build artifacts
+.pnpm-store
+dist
+node_modules
